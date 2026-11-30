@@ -18,7 +18,7 @@ The entire end-to-end data analysis process, from data cleaning to creating an i
 ## 🚀 How to Use This Repository
 1. Read the Report: Download the PDF in the report/ folder.
 2. View the Visuals: Browse the charts in the screenshots/ folder.
-3. Interact with the Dashboard: Download analysis/mental_health_trends Group K.xlsx and open it in Excel. Use the Slicers on the Dashboard sheet to filter the data dynamically.
+3. Interact with the Dashboard: Download analysis/analysis_mental_health_trends.xlsx and open it in Excel. Use the Slicers on the Dashboard sheet to filter the data dynamically.
 
 
 
