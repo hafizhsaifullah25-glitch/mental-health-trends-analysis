@@ -1,7 +1,7 @@
 # Mental Health Trends Analysis
 
 ## 📌 Project Overview
-This project explores global mental health trends using a dataset of approximately 1,000 records across 14 variables. The primary objective is to analyze how different factors—such as social media platforms, age groups, gender, country, and therapy access—correlate with mental health risk levels (Low, Medium, High).
+This project explores global mental health trends using a dataset of approximately 1,000 records across 14 variables. The primary objective is to analyze how different factors such as social media platforms, age groups, gender, country, and therapy access—correlate with mental health risk levels (Low, Medium, High).
 
 The entire end-to-end data analysis process, from data cleaning to creating an interactive dashboard, was completed entirely using **Microsoft Excel**.
 
